@@ -6,7 +6,7 @@ An end-to-end **SQL + Python** operations analytics project evaluating 15-minute
 Quick-commerce platforms promise ultra-fast (15-minute) deliveries. Late deliveries and stockout cancellations directly erode customer retention and unit economics. This project analyzes order-level telemetry to pinpoint which dark stores, time slots, and operational bottlenecks drive SLA breaches and revenue loss.
 
 ## Tech Stack
-- **SQL (SQLite / PostgreSQL compatible):** CTEs, Window Functions (`DENSE_RANK()`, `ROUND()`, Conditional Aggregation), Subqueries
+- **SQL (PostgreSQL compatible):** CTEs, Window Functions (`DENSE_RANK()`, `ROUND()`, Conditional Aggregation), Subqueries
 - **Python:** Pandas, NumPy, SQLite3, Matplotlib, Seaborn
 - **BI Readiness:** Exports clean aggregated CSVs (`outputs/powerbi_ready/`) for Power BI / Tableau dashboards
 
