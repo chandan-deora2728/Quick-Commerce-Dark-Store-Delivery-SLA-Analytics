@@ -1,0 +1,9 @@
+store_id,store_name,city,zone_capacity_orders_hr
+DS-01,Jaipur Malviya Nagar,Jaipur,45
+DS-02,Jaipur Vaishali,Jaipur,40
+DS-03,Delhi Saket,Delhi NCR,65
+DS-04,Gurugram DLF Ph-3,Delhi NCR,60
+DS-05,Mumbai Powai,Mumbai,70
+DS-06,Mumbai Lower Parel,Mumbai,65
+DS-07,Bengaluru Koramangala,Bengaluru,75
+DS-08,Bengaluru HSR,Bengaluru,60

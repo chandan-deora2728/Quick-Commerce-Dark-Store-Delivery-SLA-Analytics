@@ -1,0 +1,5 @@
+cancel_reason,cancelled_orders,share_pct,lost_revenue_inr
+Delivery Delay,174,49.43,85773.44
+Item Stockout,90,25.57,45169.08
+Rider Unavailable,49,13.92,23141.33
+Customer Cancelled,39,11.08,20600.84

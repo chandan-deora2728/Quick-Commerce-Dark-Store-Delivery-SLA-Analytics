@@ -1,0 +1,9 @@
+store_id,store_name,city,total_orders,avg_delivery_mins,sla_compliance_pct,delivered_gmv_inr,lost_gmv_inr,sla_rank
+DS-02,Jaipur Vaishali,Jaipur,573,12.96,71.03,256906.64,20549.71,1
+DS-04,Gurugram DLF Ph-3,Delhi NCR,766,13.15,68.41,350447.17,17184.78,2
+DS-01,Jaipur Malviya Nagar,Jaipur,625,13.01,67.2,297074.28,19137.51,3
+DS-03,Delhi Saket,Delhi NCR,851,13.31,66.63,390548.75,15979.91,4
+DS-06,Mumbai Lower Parel,Mumbai,822,13.46,66.3,394146.05,25433.76,5
+DS-08,Bengaluru HSR,Bengaluru,697,13.29,65.57,328401.35,17871.11,6
+DS-07,Bengaluru Koramangala,Bengaluru,826,15.8,52.06,382010.09,26954.11,7
+DS-05,Mumbai Powai,Mumbai,840,16.39,44.17,391563.63,31573.8,8
